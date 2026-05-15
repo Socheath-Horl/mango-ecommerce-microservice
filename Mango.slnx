@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/FrontEnd/">
+    <Project Path="Mango.Web/Mango.Web.csproj" Id="fbf2c0d7-8c14-4671-9988-00de8c63264b" />
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Mango.GatewaySolution/Mango.GatewaySolution.csproj" Id="f9a43e34-f09e-49f0-9686-9e6b559545da" />
+  </Folder>
+  <Folder Name="/Integration/">
+    <Project Path="Mango.MessageBus/Mango.MessageBus.csproj" Id="58d7d020-fa59-40ff-a244-4a931f558449" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="Mango.Services.AuthAPI/Mango.Services.AuthAPI.csproj" Id="153a470d-d514-461f-a159-2898a3625d9f" />
+    <Project Path="Mango.Services.CouponAPI/Mango.Services.CouponAPI.csproj" />
+    <Project Path="Mango.Services.EmailAPI/Mango.Services.EmailAPI.csproj" Id="4a12263e-614d-42b0-b8c6-0b5e1bd034e2" />
+    <Project Path="Mango.Services.OrderAPI/Mango.Services.OrderAPI.csproj" Id="9817f6a3-059e-4795-a938-f617509df59a" />
+    <Project Path="Mango.Services.ProductAPI/Mango.Services.ProductAPI.csproj" Id="7a4fb316-2d40-444c-8cb8-a1e7e4d03071" />
+    <Project Path="Mango.Services.RewardAPI/Mango.Services.RewardAPI.csproj" Id="41f256a5-f494-48d1-8474-d42f34322115" />
+    <Project Path="Mango.Services.ShoppingCartAPI/Mango.Services.ShoppingCartAPI.csproj" Id="36e08a46-5435-4b55-9b38-32126272ef1b" />
+  </Folder>
+</Solution>
